@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="BSFM — Beat Saber File Manager. A community-focused utility project for managing accessible Beat Saber files on Meta Quest.">
+  <title>BSFM — Beat Saber File Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BSFM home"><span class="brand-mark">B</span><span>BSFM</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#story">The story</a><a href="#features">Features</a>
+      <a href="#getting-started">Get started</a><a href="#troubleshooting">Help</a>
+      <a class="nav-cta" href="https://github.com/Keskayt/Beat-Saber-File-Manager-Pre-Alpha.1.00">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> AN INDEPENDENT QUEST UTILITY PROJECT</div>
+        <h1>Beat Saber files.<br><span>Less of a headache.</span></h1>
+        <p class="hero-copy">Meet BSFM — Beat Saber File Manager, an experimental utility project focused on making accessible Beat Saber files and mod-related tasks easier to manage on Meta Quest.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#getting-started">How to get started <span>→</span></a>
+          <a class="button secondary" href="https://github.com/Keskayt/Beat-Saber-File-Manager-Pre-Alpha.1.00">Explore the source ↗</a>
+        </div>
+        <div class="hero-meta"><span>Current development line</span><strong>Pre-Alpha 1.01</strong><span class="dot">•</span><span>Experimental software</span></div>
+      </div>
+      <div class="hero-card" aria-label="BSFM feature preview">
+        <div class="window-top"><span></span><span></span><span></span><b>BSFM / CONTROL CENTER</b></div>
+        <div class="mock-title">Your Beat Saber toolkit</div>
+        <div class="mock-row"><div class="mock-icon purple">▦</div><div><b>File manager</b><small>Browse files you can access</small></div><span class="mock-arrow">↗</span></div>
+        <div class="mock-row"><div class="mock-icon blue">♫</div><div><b>Beat Saber tools</b><small>Mod folder tools & diagnostics</small></div><span class="mock-arrow">↗</span></div>
+        <div class="mock-row"><div class="mock-icon green">↓</div><div><b>Discover</b><small>Explore mod catalog sources</small></div><span class="mock-arrow">↗</span></div>
+        <div class="mock-status"><span class="status-dot"></span> Development build · use with care</div>
+      </div>
+    </section>
+
+    <section class="notice"><strong>⚠ Pre-Alpha notice</strong><span>BSFM is experimental. Features may be incomplete, device access varies, and file operations can cause data loss. Back up important files before using it.</span></section>
+
+    <section class="section intro" id="about">
+      <div class="section-kicker">01 / WHAT IS BSFM?</div>
+      <div class="section-grid">
+        <h2>A utility built around<br>your Quest workflow.</h2>
+        <div><p>BSFM stands for <strong>Beat Saber File Manager</strong>. It is an Android application being developed for Meta Quest, with tools intended to make file browsing and common Beat Saber-related tasks more approachable.</p><p>Instead of treating every task as a separate command or app, BSFM aims to bring useful tools together in one place. What the app can access still depends on Android and Horizon OS permissions, the device, and the current build.</p></div>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-kicker">02 / THE BACKSTORY</div>
+      <div class="story-card">
+        <div class="story-mark">B</div>
+        <div><h2>It started with a simple idea.</h2>
+          <p>BSFM began as a project to make managing Beat Saber files on Quest less tedious. Working with game files, permissions, and mod-related folders can involve a lot of separate steps — and not every player wants to deal with that manually.</p>
+          <p>The idea grew into a standalone file-manager-style app: one place to explore accessible files, experiment with useful tools, and make the process easier to understand. Along the way, it also became a hands-on development project — learning how an Android app is put together, testing it on real Quest hardware, and improving it one build at a time.</p>
+          <p class="story-note">This is an early project, not a finished commercial product. The goal is to keep building, testing, and being transparent about what works.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-kicker">03 / WHAT IT'S FOR</div>
+      <div class="section-heading"><h2>One project. A growing toolkit.</h2><p>These are the tools planned or present in the current development line. Availability and reliability vary by feature.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">▤</div><h3>File browsing</h3><p>Explore accessible storage, inspect files, and work with common file operations where Android permissions allow.</p><span class="tag">Core direction</span></article>
+        <article class="feature"><div class="feature-icon">♫</div><h3>Beat Saber tools</h3><p>View accessible mod files, remove individual files, and use basic Beat Saber diagnostics.</p><span class="tag">Partial in PA1.01</span></article>
+        <article class="feature"><div class="feature-icon">⬇</div><h3>Mod discovery</h3><p>Explore a mod catalog feed and download entries when a direct supported download is available.</p><span class="tag">Experimental</span></article>
+        <article class="feature"><div class="feature-icon">▣</div><h3>Backup & restore</h3><p>Create and restore ZIP backups of the accessible Mods folder. This is not a full game backup.</p><span class="tag">Partial in PA1.01</span></article>
+        <article class="feature"><div class="feature-icon">◉</div><h3>Storage overview</h3><p>Scan accessible files for a basic storage summary and identify some of the largest files.</p><span class="tag">Experimental</span></article>
+        <article class="feature"><div class="feature-icon">⌁</div><h3>Diagnostics</h3><p>Check basic permission, Shizuku connection, Beat Saber installation, and folder-access status.</p><span class="tag">Basic checks</span></article>
+      </div>
+      <p class="fine-print">A downloaded QMOD is not automatically installed by the current catalog tool. Full mod installation, dependency handling, compatibility validation, and Shizuku-powered file operations are not yet implemented in this development build.</p>
+    </section>
+
+    <section class="section getting-started" id="getting-started">
+      <div class="section-kicker">04 / GETTING STARTED</div>
+      <div class="section-heading"><h2>Getting BSFM up and running.</h2><p>Use a build from the project's GitHub repository. The exact steps can vary depending on your computer, headset, and Android installer.</p></div>
+      <div class="steps">
+        <div class="step"><span>01</span><div><h3>Open the project page</h3><p>Visit the <a href="https://github.com/Keskayt/Beat-Saber-File-Manager-Pre-Alpha.1.00">BSFM Pre-Alpha GitHub repository</a> and look for the latest available build or release information.</p></div></div>
+        <div class="step"><span>02</span><div><h3>Download the APK</h3><p>If a GitHub Actions build is provided as an artifact, download the artifact ZIP and extract the APK from it. If a release provides an APK directly, use that file.</p></div></div>
+        <div class="step"><span>03</span><div><h3>Sideload it to your Quest</h3><p>Connect your headset using a supported sideloading method, such as SideQuest, then choose the BSFM APK to install. Follow the prompts shown by your device or installer.</p></div></div>
+        <div class="step"><span>04</span><div><h3>Open BSFM and review permissions</h3><p>Launch BSFM from your Quest app library. Grant only the permissions needed for the features you want to test. Some protected Android folders may remain inaccessible even when broad storage permission is enabled.</p></div></div>
+        <div class="step"><span>05</span><div><h3>Test carefully</h3><p>Start with browsing and read-only tools. Back up important data before trying deletion or restore operations. Report problems through the project's GitHub page.</p></div></div>
+      </div>
+      <div class="callout"><strong>Important:</strong> Installing BSFM does not automatically grant access to protected Beat Saber directories. Android and Horizon OS enforce restrictions that the app cannot simply bypass.</div>
+      <a class="text-link" href="https://github.com/Keskayt/Beat-Saber-File-Manager-Pre-Alpha.1.00">Go to the BSFM repository ↗</a>
+    </section>
+
+    <section class="section help-section" id="troubleshooting">
+      <div class="section-kicker">05 / HELP & TROUBLESHOOTING</div>
+      <div class="section-heading"><h2>When something doesn't work.</h2><p>Quest storage access can be complicated. A clear error message is more useful than silently pretending a folder is available.</p></div>
+      <div class="help-grid">
+        <div class="help-item"><h3>Folder is inaccessible</h3><p>The folder may be protected by Android or Horizon OS, missing, or outside the app's granted access. Check permissions and confirm the folder exists.</p></div>
+        <div class="help-item"><h3>Shizuku isn't connected</h3><p>Installing Shizuku is not the same as starting its service or authorizing BSFM. Check all three states separately.</p></div>
+        <div class="help-item"><h3>APK won't install</h3><p>Confirm the APK finished downloading and that your installer is allowed to install apps from that source. Re-select the APK after changing the setting.</p></div>
+        <div class="help-item"><h3>Something went wrong</h3><p>Record the BSFM version, headset model, what you were doing, and the full error text. Include those details when reporting an issue.</p></div>
+      </div>
+      <p class="fine-print">A searchable, permanent error-code reference is planned. Until it is available in the app, use the full error text and report it on GitHub.</p>
+    </section>
+
+    <section class="closing">
+      <div class="section-kicker">06 / FOLLOW DEVELOPMENT</div>
+      <h2>Still building. Still improving.</h2>
+      <p>BSFM is a work in progress. Follow the repository for source changes, builds, bug reports, and future releases.</p>
+      <div class="hero-actions"><a class="button primary" href="https://github.com/Keskayt/Beat-Saber-File-Manager-Pre-Alpha.1.00">Visit BSFM on GitHub ↗</a><a class="button secondary" href="https://github.com/Keskayt/Beat-Saber-File-Manager-Pre-Alpha.1.00/issues">Report an issue ↗</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">B</span><span>BSFM</span></a><span>Beat Saber File Manager · Independent community project</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
